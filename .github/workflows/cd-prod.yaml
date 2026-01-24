@@ -1,0 +1,23 @@
+name: Deploy to Production
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy-prod:
+    runs-on: ubuntu-latest
+    environment: production
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Pull Docker image built in CI
+        run: docker pull ${{ secrets.DOCKERHUB_USERNAME }}/w14g2:latest}
+
+      - name: Deploy to Render
+  run: |
+    curl -X POST https://api.render.com/deploy/web/<SERVICE_ID>
+

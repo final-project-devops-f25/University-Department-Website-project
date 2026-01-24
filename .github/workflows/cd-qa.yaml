@@ -1,0 +1,22 @@
+name: Deploy to Staging
+
+on:
+  push:
+    branches:
+      - staging
+
+jobs:
+  deploy-staging:
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Pull Docker image built in CI
+        run: docker pull ${{ secrets.DOCKERHUB_USERNAME }}/w14g2:latest}
+
+      - name: Deploy to Render
+  run: |
+    curl -X POST https://api.render.com/deploy/web/<SERVICE_ID>
+

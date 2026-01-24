@@ -1,0 +1,20 @@
+{
+  "name": "university-department-website-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/final-project-devops-f25/University-Department-Website-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/final-project-devops-f25/University-Department-Website-project/issues"
+  },
+  "homepage": "https://github.com/final-project-devops-f25/University-Department-Website-project#readme"
+}
